@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 709974a60d5619b499ded5c9ca8ffdb0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9065510873335092047
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_0
+  - first:
+      213: 7659269626013515124
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_1
+  - first:
+      213: -3681626815132568360
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_2
+  - first:
+      213: 4111291741379961543
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_3
+  - first:
+      213: -4496087714092678989
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_4
+  - first:
+      213: -53170452731752410
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_5
+  - first:
+      213: 2975998435632821849
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_6
+  - first:
+      213: -8736916178027944694
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_7
+  - first:
+      213: 295339517596168722
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_8
+  - first:
+      213: 9079941310815727507
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_9
+  - first:
+      213: -6547902194385662171
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_10
+  - first:
+      213: -2241943013203557835
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_11
+  - first:
+      213: -4349025972277031744
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_12
+  - first:
+      213: -2399579042484329909
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_13
+  - first:
+      213: -3893291784706265410
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_14
+  - first:
+      213: 7618006221195481878
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_15
+  - first:
+      213: 346191014848189022
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_16
+  - first:
+      213: 1736670967052104232
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_17
+  - first:
+      213: 6613259709168832176
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_18
+  - first:
+      213: 8916715871660101142
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_19
+  - first:
+      213: -5854700268072417189
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_20
+  - first:
+      213: -5360814436385034643
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_21
+  - first:
+      213: -2503764038048299539
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_22
+  - first:
+      213: -617706040776189717
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_23
+  - first:
+      213: 3622560457206949116
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_24
+  - first:
+      213: -2964998129407949183
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_25
+  - first:
+      213: -5484398507146482580
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_26
+  - first:
+      213: -1662266439140574250
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_27
+  - first:
+      213: -7740988208058262567
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_28
+  - first:
+      213: -5655057577831322476
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_29
+  - first:
+      213: 6949601981866404927
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_30
+  - first:
+      213: -7542360890767494550
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_31
+  - first:
+      213: 7039294533228835598
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_32
+  - first:
+      213: 477895310923424285
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_33
+  - first:
+      213: 2682235567303565895
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_34
+  - first:
+      213: -6574860857026682322
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_35
+  - first:
+      213: -1259959212242296099
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_36
+  - first:
+      213: -7615483875333375029
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_37
+  - first:
+      213: -1713707616459472517
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_38
+  - first:
+      213: -8925823987330000119
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_39
+  - first:
+      213: -2516388250907615094
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_40
+  - first:
+      213: -1663434025638535835
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_41
+  - first:
+      213: 3467921995725851900
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_42
+  - first:
+      213: -5300698936004750968
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_43
+  - first:
+      213: -5721404541480826274
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_44
+  - first:
+      213: -666942678035993534
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_45
+  - first:
+      213: 8466193196170820280
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_46
+  - first:
+      213: 8458401627436665401
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_47
+  - first:
+      213: 2930446046535886364
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_48
+  - first:
+      213: -1396354941095432165
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_49
+  - first:
+      213: -4868838027764707420
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_50
+  - first:
+      213: 5689312702817984887
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_51
+  - first:
+      213: 7199388250001637702
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_52
+  - first:
+      213: -7216529887066318944
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_53
+  - first:
+      213: -8243462759601008466
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_54
+  - first:
+      213: 4206696282806067569
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_55
+  - first:
+      213: 7526668005214269059
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_56
+  - first:
+      213: -7935307392981473006
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_57
+  - first:
+      213: -138150892086241801
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_58
+  - first:
+      213: -6162831328943272961
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_59
+  - first:
+      213: 800187491623835514
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_60
+  - first:
+      213: 6524457335445542050
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_61
+  - first:
+      213: -6368977093492031425
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_62
+  - first:
+      213: 2987360687199647110
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_63
+  - first:
+      213: -3484207795389055812
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_64
+  - first:
+      213: -6093284196296143057
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_65
+  - first:
+      213: -1264982238318393817
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_66
+  - first:
+      213: -5702179456150451333
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_67
+  - first:
+      213: -3787527176967793590
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_68
+  - first:
+      213: 3370332229466809605
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_69
+  - first:
+      213: -8729955992917797937
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_70
+  - first:
+      213: -1032326906969543794
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_71
+  - first:
+      213: -8214079602708958604
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_72
+  - first:
+      213: -271443617913378210
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_73
+  - first:
+      213: -6529859422643791098
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_74
+  - first:
+      213: 4357435596862864100
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_75
+  - first:
+      213: 2629204591061794236
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_76
+  - first:
+      213: -3781547020606081938
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_77
+  - first:
+      213: 2608342675182391428
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_78
+  - first:
+      213: 8818739604098292191
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_79
+  - first:
+      213: 4746865177715852569
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_80
+  - first:
+      213: 3680566921801989001
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_81
+  - first:
+      213: 313323114281562892
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_82
+  - first:
+      213: 3958379787501619454
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_83
+  - first:
+      213: -6953592453003056961
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_84
+  - first:
+      213: 1718340413138128411
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_85
+  - first:
+      213: -750421897366866332
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_86
+  - first:
+      213: -7672466094555131271
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_87
+  - first:
+      213: -6878025291979760351
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_88
+  - first:
+      213: 6178017446375596175
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_89
+  - first:
+      213: -555295503246292145
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_90
+  - first:
+      213: 3673852715467641505
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_91
+  - first:
+      213: -1638047897703916108
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_92
+  - first:
+      213: 1275816667592226651
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_93
+  - first:
+      213: -6836881329540442385
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_94
+  - first:
+      213: 8357902406184578738
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_95
+  - first:
+      213: -4996920369553728469
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_96
+  - first:
+      213: 7678744960310015390
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_97
+  - first:
+      213: -1520164140995449493
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_98
+  - first:
+      213: -617918108355039410
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_99
+  - first:
+      213: -8695115900023174
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_100
+  - first:
+      213: -9128957435914702424
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_101
+  - first:
+      213: -6446841968030521214
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_102
+  - first:
+      213: -1788412079917810005
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_103
+  - first:
+      213: -8057342346520569114
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_104
+  - first:
+      213: 3852508204778861173
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_105
+  - first:
+      213: 1067030738608075995
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_106
+  - first:
+      213: 23147248876272936
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_107
+  - first:
+      213: 5238470365391480130
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_108
+  - first:
+      213: 8177185052141286658
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_109
+  - first:
+      213: -8765042987702372380
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_110
+  - first:
+      213: -1429653052026204693
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_111
+  - first:
+      213: -5292420076883823891
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_112
+  - first:
+      213: 1894094865692732733
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_113
+  - first:
+      213: 4041968142284525387
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_114
+  - first:
+      213: 1051426601047345669
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_115
+  - first:
+      213: -4606416196567626505
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_116
+  - first:
+      213: -7262789521432028559
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_117
+  - first:
+      213: -395148807359127617
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_118
+  - first:
+      213: -5941485629870602229
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_119
+  - first:
+      213: 6888150456041919440
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_120
+  - first:
+      213: 88375614196641400
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_121
+  - first:
+      213: -4388479991841673149
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_122
+  - first:
+      213: -4223566964466785816
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_123
+  - first:
+      213: -2225937282198480611
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_124
+  - first:
+      213: -536432008540089238
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_125
+  - first:
+      213: 8262916179087697517
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_126
+  - first:
+      213: -5740856481890849615
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_127
+  - first:
+      213: -6288364278128112277
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_128
+  - first:
+      213: 6258547191398855607
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_129
+  - first:
+      213: -3545391491960368468
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_130
+  - first:
+      213: 31372829030617941
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_131
+  - first:
+      213: 7135202008368610221
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_132
+  - first:
+      213: -8927181456503014727
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_133
+  - first:
+      213: 4044404211264281276
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_134
+  - first:
+      213: 7859394715473570929
+    second: Immagine ChatGPT 12 nov 2026, 17_17_06-9_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f435490bb1a2fcd70800000000000000
+      internalID: 9065510873335092047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d7971f4213b4a60800000000000000
+      internalID: 7659269626013515124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d47870faeb38ecc0800000000000000
+      internalID: -3681626815132568360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c223f46e0e3e0930800000000000000
+      internalID: 4111291741379961543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0028a9b00ba91c0800000000000000
+      internalID: -4496087714092678989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Immagine ChatGPT 12 nov 2026, 17_17_06-9_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620906441c9134ff0800000000000000
+      internalID: -53170452731752410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90a1ac4cb1cc0674599b88336fa465d6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_0: 9065510873335092047
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_1: 7659269626013515124
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_2: -3681626815132568360
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_3: 4111291741379961543
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_4: -4496087714092678989
+      Immagine ChatGPT 12 nov 2026, 17_17_06-9_5: -53170452731752410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

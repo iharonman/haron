@@ -1,0 +1,1594 @@
+fileFormatVersion: 2
+guid: e36a32eb5cafdb044bae1f7819c9d0c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5421496408040703306
+    second: Foglio sprite di agente robotico tattico_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45825042460d3b40800000000000000
+      internalID: 5421496408040703306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581a6f158fb49f4449c97216c92c366d
+      internalID: 560749473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69bdf84665e46344968ad3c04e9f2be
+      internalID: -2023518188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbe09702e265c24390f7e49f8e38a6c
+      internalID: -1517424307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906ffe0b0bb208040b0b33c74007ba19
+      internalID: 1369497977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a2051cf2d4ff94b9969866bd470231
+      internalID: 961956869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe345fda3f863845b22939672b78a31
+      internalID: 1366334125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 987
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b5ab8e36c07d6841a931102a9132ce7
+      internalID: -461175671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25627d40d1c2908478ff3c3ddb16540e
+      internalID: 1562612961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30a87a49b19e264b99c46239591b7e6
+      internalID: 2015633565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d8c860421aa57741b7fe45590225214
+      internalID: 71461930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 825b157fdbcd07342ba6d3ece1156a01
+      internalID: -1748937543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83db4906f6896ea418d663b77885458e
+      internalID: -1309566651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85fd87de6f8276e48bed5fc2b885cd19
+      internalID: 1194409405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f785b67f028721743a1445cdc7778616
+      internalID: -1303060232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_15
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 846
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc8317d2fe8976b48ab6eedafbe19414
+      internalID: -1243941103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fc11d751caab641b402a83899b00ef
+      internalID: 1244590378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9cf6383f473e749895db4a62652ec0
+      internalID: -155797145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_18
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d599202c7ea0bf440afcfacfaf9329a1
+      internalID: 1490600276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad53f69d4b260a4d9f65240755fe991
+      internalID: -2053405879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e173b9ddc5b143e43baaed11a1be7353
+      internalID: -1741206345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_21
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcbbdfcc6e6a4a249bbeca6bca24dbcf
+      internalID: 762568468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25de9731e7adda54cb09f3e02c434508
+      internalID: 1267087450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_23
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 705
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be072970d8108f1448aa48a8465edc84
+      internalID: -1026488446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d7ed8d9007b67419a46a0588fc1117
+      internalID: 787844598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ca9654d3a93c95419ef2f6db9467e9f
+      internalID: 898774045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3ba6fe61b455245a4c3746b94bf9bd
+      internalID: -949769209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_27
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a72a6843770ab45bdf91a36ec8ca3c
+      internalID: 350117809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46311dc103e4c54189cb5594578d34c
+      internalID: 1272037004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_29
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e71377803576242bc94cb6353d5a55
+      internalID: 48182245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03bb5f6add2394d4b821a9c2893561b3
+      internalID: 557244994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 564
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383a4a2746a51854d99486f1860d9434
+      internalID: 205527898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabe8e8476a9e554a9415b06e4598da2
+      internalID: 999246098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120ec0313cf63de4ab6877f5691de0f6
+      internalID: 1658640426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0f4ee24b6372d4cb5382c14665a158
+      internalID: -87124265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_35
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552f20ea7ab02a24096211246528ad1c
+      internalID: -1851480384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_36
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e6b4960552746844b3279d2cb61e68a
+      internalID: 382364992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_37
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8aa58fd1b2d2484e9ffc7ff34d39432
+      internalID: -1776842570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_38
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a7781e6d660bb4b8ddb2e388536a13
+      internalID: -433705091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_39
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 423
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532a1154ea89a9b459c4de28b49f481c
+      internalID: -258294267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6515334fcaf2c704f8caff9beb210af3
+      internalID: 864345919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a2e3fee56f3784c9e6b59571e31849
+      internalID: 625510604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_42
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4443c798816a44db1631d8a6b22e4c
+      internalID: 721590688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_43
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391ed52eb7ffc12428fb293f37c32f6b
+      internalID: 1584963701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_44
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f68958c76e63db4ca68a607bfb24dab
+      internalID: 1716669786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_45
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96962809e698654429b5d85ebda806bb
+      internalID: -587538478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_46
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff374ab1b463424d882a34a7ee500ef
+      internalID: 1237152419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_47
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 282
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c924223b6cef03543b65f4caa53a2f7b
+      internalID: -788293753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11c38bb326f584b46ad5eb31b648ba97
+      internalID: 1024965626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_49
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087c5f9304be996419719e44de790318
+      internalID: 1146363504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddeaae79cb4a22d48972e05baee261df
+      internalID: -888693521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d70509bb5718bd449df0ca967518c65
+      internalID: -419848228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284f661f12e794d44bb428ba9214034c
+      internalID: -715445658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_53
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3783a0aceb2fe154496488e563462bfb
+      internalID: -1412849029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_54
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a553941c0cee33d408d52be6ba854d80
+      internalID: -1827917047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_55
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 141
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ed936fc5b52cf4cb05ecbb1b1342bb
+      internalID: 781224092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02dbc7e508e78b542bd96e10122a3cba
+      internalID: 2092261835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_57
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f56430d381c6ea48a9d0df44fc2e6d3
+      internalID: 988627450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_58
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0868e81294c7b48468ac286b5d9a699f
+      internalID: 1822370242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_59
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e290f2c898525e43bedc170b58bd4bb
+      internalID: -1347740225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_60
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99dc84852ad5d7c4b88176050bb89112
+      internalID: 798560832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_61
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a77c81c5683b64eaafeb6d204a1570
+      internalID: 1077002893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_62
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dea2815ba95f20d4f9d4c95ca95a17cc
+      internalID: -1177217454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foglio sprite di agente robotico tattico_63
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43cbd2d7afa2d1341bcaad85d2b4d6d6
+      internalID: 1904686246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7a2587f69746d504e9ab5cf11acd8c98
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":8.0},"gridSpriteSize":{"x":128.0,"y":141.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Foglio sprite di agente robotico tattico_0: 5421496408040703306
+      Foglio sprite di agente robotico tattico_1: 560749473
+      Foglio sprite di agente robotico tattico_10: 71461930
+      Foglio sprite di agente robotico tattico_11: -1748937543
+      Foglio sprite di agente robotico tattico_12: -1309566651
+      Foglio sprite di agente robotico tattico_13: 1194409405
+      Foglio sprite di agente robotico tattico_14: -1303060232
+      Foglio sprite di agente robotico tattico_15: -1243941103
+      Foglio sprite di agente robotico tattico_16: 1244590378
+      Foglio sprite di agente robotico tattico_17: -155797145
+      Foglio sprite di agente robotico tattico_18: 1490600276
+      Foglio sprite di agente robotico tattico_19: -2053405879
+      Foglio sprite di agente robotico tattico_2: -2023518188
+      Foglio sprite di agente robotico tattico_20: -1741206345
+      Foglio sprite di agente robotico tattico_21: 762568468
+      Foglio sprite di agente robotico tattico_22: 1267087450
+      Foglio sprite di agente robotico tattico_23: -1026488446
+      Foglio sprite di agente robotico tattico_24: 787844598
+      Foglio sprite di agente robotico tattico_25: 898774045
+      Foglio sprite di agente robotico tattico_26: -949769209
+      Foglio sprite di agente robotico tattico_27: 350117809
+      Foglio sprite di agente robotico tattico_28: 1272037004
+      Foglio sprite di agente robotico tattico_29: 48182245
+      Foglio sprite di agente robotico tattico_3: -1517424307
+      Foglio sprite di agente robotico tattico_30: 557244994
+      Foglio sprite di agente robotico tattico_31: 205527898
+      Foglio sprite di agente robotico tattico_32: 999246098
+      Foglio sprite di agente robotico tattico_33: 1658640426
+      Foglio sprite di agente robotico tattico_34: -87124265
+      Foglio sprite di agente robotico tattico_35: -1851480384
+      Foglio sprite di agente robotico tattico_36: 382364992
+      Foglio sprite di agente robotico tattico_37: -1776842570
+      Foglio sprite di agente robotico tattico_38: -433705091
+      Foglio sprite di agente robotico tattico_39: -258294267
+      Foglio sprite di agente robotico tattico_4: 1369497977
+      Foglio sprite di agente robotico tattico_40: 864345919
+      Foglio sprite di agente robotico tattico_41: 625510604
+      Foglio sprite di agente robotico tattico_42: 721590688
+      Foglio sprite di agente robotico tattico_43: 1584963701
+      Foglio sprite di agente robotico tattico_44: 1716669786
+      Foglio sprite di agente robotico tattico_45: -587538478
+      Foglio sprite di agente robotico tattico_46: 1237152419
+      Foglio sprite di agente robotico tattico_47: -788293753
+      Foglio sprite di agente robotico tattico_48: 1024965626
+      Foglio sprite di agente robotico tattico_49: 1146363504
+      Foglio sprite di agente robotico tattico_5: 961956869
+      Foglio sprite di agente robotico tattico_50: -888693521
+      Foglio sprite di agente robotico tattico_51: -419848228
+      Foglio sprite di agente robotico tattico_52: -715445658
+      Foglio sprite di agente robotico tattico_53: -1412849029
+      Foglio sprite di agente robotico tattico_54: -1827917047
+      Foglio sprite di agente robotico tattico_55: 781224092
+      Foglio sprite di agente robotico tattico_56: 2092261835
+      Foglio sprite di agente robotico tattico_57: 988627450
+      Foglio sprite di agente robotico tattico_58: 1822370242
+      Foglio sprite di agente robotico tattico_59: -1347740225
+      Foglio sprite di agente robotico tattico_6: 1366334125
+      Foglio sprite di agente robotico tattico_60: 798560832
+      Foglio sprite di agente robotico tattico_61: 1077002893
+      Foglio sprite di agente robotico tattico_62: -1177217454
+      Foglio sprite di agente robotico tattico_63: 1904686246
+      Foglio sprite di agente robotico tattico_7: -461175671
+      Foglio sprite di agente robotico tattico_8: 1562612961
+      Foglio sprite di agente robotico tattico_9: 2015633565
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
