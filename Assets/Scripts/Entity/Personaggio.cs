@@ -1,31 +1,73 @@
+using System;
 using UnityEngine;
 
-[RequireComponent(typeof(StatistichePersonaggio))]
-public abstract class Personaggio : MonoBehaviour
+public class StatistichePersonaggio : MonoBehaviour, IDanneggiabile, ICurabile
 {
-    [Header("Identitá")]
-    [SerializeField] private string nomePersonaggio = "Personaggio";
+    [Header("Attributi")]
+    [SerializeField] private int vitaMassima = 100;
+    [SerializeField] private int forza = 10;
+    [SerializeField] private int difesa = 5;
 
-    protected StatistichePersonaggio statistiche;
+    public int VitaAttuale { get; private set; }
+    public int VitaMassima { get { return vitaMassima; } }
+    public int Forza { get { return forza; } }
+    public int Difesa { get { return difesa; } }
 
-    public string Nome
+    public event Action ValoriModificati;
+    public event Action<Personaggio> Morto;
+
+    public void Awake()
     {
-        get { return nomePersonaggio; }
-
+        vitaMassima = Mathf.Max(1, vitaMassima);
+        forza = Mathf.Max(0, forza);
+        difesa = Mathf.Max(0, difesa);
+        VitaAttuale = vitaMassima;
     }
 
-    public StatistichePersonaggio Statistiche
+    public void SubisciDanno(int danno)
     {
-        get { return statistiche;  }
+        SubisciDanno(danno, null);
     }
 
-    public bool EVivo
+    public void SubisciDanno(int danno, Personaggio attaccante)
     {
-        get { return statistiche.VitaAttuale > 0; }
+        if (danno <= 0 || VitaAttuale <= 0) { return; }
+        int dannoEffettivo = Mathf.Max(1, danno - difesa);
+        VitaAttuale = Mathf.Max(0, VitaAttuale - dannoEffettivo);
+        ValoriModificati?.Invoke();
+        if (VitaAttuale == 0) { Morto?.Invoke(attaccante); }
+    }
+    public void Cura(int quantita)
+    {
+        if (quantita <= 0 || VitaAttuale <= 0) { return; }
+
+        int nuovaVita = Mathf.Min(vitaMassima, VitaAttuale + quantita);
+        if (nuovaVita == VitaAttuale) { return; }
+        VitaAttuale = nuovaVita;
+        ValoriModificati?.Invoke();
     }
 
-    protected virtual void Awake()
+    public void AumentaStatistiche(int bonusVita, int bonusForza, int bonusDifesa)
     {
-        statistiche = GetComponent<StatistichePersonaggio>();
+        if (VitaAttuale <= 0) { return; }
+        vitaMassima += Mathf.Max(0, bonusVita);
+        forza += Mathf.Max(0, bonusForza);
+        difesa += Mathf.Max(0, bonusDifesa);
+        VitaAttuale = VitaMassima;
+        ValoriModificati?.Invoke();
     }
+
+    [ContextMenu("TEST - Subisci 20 danni")]
+    private void TestDanno()
+    {
+        SubisciDanno(20);
+    }
+
+
+    [ContextMenu("TEST - Cura 20 Punti")]
+    private void TestCura()
+    {
+        Cura(20);
+    }
+
 }
